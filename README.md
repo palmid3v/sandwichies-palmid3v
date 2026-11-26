@@ -56,3 +56,8 @@ El enlace web identifica el sitio del proyecto; su disponibilidad no certifica l
 
 **Sandwichies · PALMI-D3V**  
 *Build · Create · Improve · Validate.*
+
+
+## 📚 Documentation status · 2026-11-26
+
+See [DOCUMENTATION-STATUS-2026-11-26.md](docs/DOCUMENTATION-STATUS-2026-11-26.md) for current ownership, operational boundaries and release gates.
